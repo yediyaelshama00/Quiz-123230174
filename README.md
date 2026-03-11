@@ -1,3 +1,3 @@
-# latihan_kuis_a
+# latihan_kuis
 
 A new Flutter project.
